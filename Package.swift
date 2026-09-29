@@ -15,7 +15,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdManager",
-            url: "https://github.com/FreeWheelVIS/FWAdManager_Apple/releases/download/7.20.0/Apple_AdManagerDistribution_7.20.0.zip",
-            checksum: "d26ac6def89c9ff77c4daeb80d3c6184603d481cc40b98a9a841358e55827c95"),
+            url: "https://github.com/FreeWheelVIS/FWAdManager_Apple/releases/download/7.21.0/Apple_AdManagerDistribution_7.21.0.zip",
+            checksum: "3043b9e00f081582dce239d745a66b28ec759865d7bcb492f9c63fc9994482f3"),
     ]
 )

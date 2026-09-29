@@ -1,4 +1,12 @@
 ## Change Log
+**7.21.0**
+- TVP-82289 [iOS/tvOS] Update to fire VAST 500 General NonLinear error if NonLinear VAST ad fails during renderer initialization.  
+- TVP-76891 [iOS/tvOS] Update to support iOS/tvOS 27.0
+    - Minimum supported iOS/tvOS version is now 15.0
+    - Update SIMIDRenderer to fix edge case that can cause Media:play and Media:playing events to not be received by creative due to race condition.
+- TVP-74871 [iOS/tvOS] Add support for pause midroll ads from VAST NonLinear node for iOS.
+    - For tvOS, we added support for other VAST NonLinear ads in addition to pause ads. Please note that tvOS only supports image contentType for pause ads, overlay ads, and companion ads.
+
 **7.20.0**
 - TVP-15007 [iOS/tvOS] Update rendition selection logic to use bitrate in adResponse if the calculated bitrate value is invalid.
 - TVP-75784 [iOS/tvOS] Fix edge case where if a clickthrough url is set by calling `adInstance.setEventCallbackUrls`, the url will not be updated if retrieved through calling `adInstance.getEventCallbackUrlsByEventName`.
