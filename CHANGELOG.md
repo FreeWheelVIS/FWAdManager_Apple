@@ -1,4 +1,12 @@
 ## Change Log
+**7.22.0**
+- TVP-81322 [iOS/tvOS] Update OMSDK to version 1.6.10.
+
+-TVP-77639 [iOS] Improve accessibility of the in-app view used for clickthroughs.
+    - The in-app view now acts as a modal to assistive technologies, allowing focus to remain within the content of the view.
+    - The in-app view toolbar navigation buttons announce themselves properly to VoiceOver.
+    - The in-app view can be dismissed with the Escape key on an external keyboard.
+
 **7.21.0**
 - TVP-82289 [iOS/tvOS] Update to fire VAST 500 General NonLinear error if NonLinear VAST ad fails during renderer initialization.  
 - TVP-76891 [iOS/tvOS] Update to support iOS/tvOS 27.0
