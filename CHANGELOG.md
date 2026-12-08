@@ -1,4 +1,16 @@
 ## Change Log
+**7.23.0**
+- TVP-82022 [iOS/tvOS] Add support for additional VAST error codes:
+    FWErrorVastTraffickingError (200) - Media player received an Ad type that it was not expecting and/or cannot play.
+    FWErrorVastLinearityNotMatch (201): The ad slot expected a linear ad but only non-linear ads were provided (or vice-versa).
+    FWErrorVastGeneralLinearError (400): A general error occurred when rendering an ad video.
+    FWErrorVastGeneralNonLinearError (500): A general error occurred when rendering an overlay ad.
+    FWErrorVastGeneralCompanionError (600): A general error occurred when rendering a companion ad.
+    FWErrorVastGeneralVpaidError (901): A general error occurred when rendering a VPAID ad.
+- TVP-84598 [iOS/tvOS] Update FWRendererVolumeHandler.currentDeviceVolume to eliminate AVAudioSession_iOS warning.
+- TVP-86239 [iOS/tvOS] Avoid duplicate initialization error events and beacons when a renderer has already reported failure.
+- TVP-85905 [iOS/tvOS] Update VAST parsing and translation so that VAST error urls will fire for errors with VAST companion ads.
+
 **7.22.0**
 - TVP-81322 [iOS/tvOS] Update OMSDK to version 1.6.10.
 
